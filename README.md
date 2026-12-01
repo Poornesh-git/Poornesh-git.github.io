@@ -1,54 +1,45 @@
-# Allam Poornesh — Personal Portfolio
+# Allam Poornesh · Product Management Portfolio
 
-A modern, production-ready personal portfolio website built with **React + Vite + Tailwind CSS + Framer Motion**.
+A React + Vite portfolio positioning Allam Poornesh as an aspiring AI Product Manager, with business-facing experience, engineering depth, and AI research. The site distinguishes professional responsibilities, internal work, personal projects, academic research, and planned PM artifacts.
 
-🌐 **Live Site:** [https://Poornesh-git.github.io](https://Poornesh-git.github.io)
+## Portfolio structure
 
-## 🚀 Tech Stack
+- Home and About
+- Product Experience
+- Featured Projects
+- Product Management Journey
+- AI & Technical Expertise
+- Research & Publications
+- Experience
+- Education & Certifications
+- Contact
 
-- **React 19** — UI framework
-- **Vite 7** — Lightning-fast build tool
-- **Tailwind CSS 3** — Utility-first styling
-- **Framer Motion** — Smooth animations
-- **React Icons** — Icon library
+The existing resume is served from `public/Allam_Poornesh_Resume.pdf`. Its path is configurable in `src/data/portfolio.js`; set `profile.resumePath` to `null` to hide the download link.
 
-## 📁 Sections
+## Update portfolio content
 
-- **Hero** — Introduction with CTA buttons
-- **About** — Background, education, and goals
-- **Skills** — Categorized tech stack
-- **Projects** — Featured projects with modal detail view
-- **Internship** — Work experience at Tessolve Semiconductor
-- **Certifications** — Azure, Salesforce, Wipro, ML certs
-- **Achievements** — Industry recognitions and PPO
-- **Contact** — Contact form and social links
+Most portfolio content lives in `src/data/portfolio.js`: profile details, navigation, product experience, projects, PM journey, skills, research, work experience, education, and certifications.
 
-## 🛠️ Local Development
+To add a project, add an object to `projects` with a unique `id`, category, product context (`problem`, `audience`, `insight`, and `solution`), features, contribution, technologies, status, limitations, and only verified links. Project presentation is shared by `src/components/ProjectCard.jsx`.
+
+To publish a future PM case study, add an item to `journey.planned` with a title, description, a status other than `Coming Soon`, and a `sections` object. Use the exact field names from `caseStudyFields` for keys and write only completed, evidence-backed content. `src/components/CaseStudyCard.jsx` renders populated sections and keeps planned entries clearly marked.
+
+## Local development
 
 ```bash
-# Install dependencies
-npm install
-
-# Start dev server
+npm ci
 npm run dev
-
-# Build for production
+npm run lint
 npm run build
-
-# Preview production build
 npm run preview
 ```
 
-## 🚢 Deploy to GitHub Pages
+## GitHub Pages deployment
 
-```bash
-npm run deploy
-```
+The Vite configuration targets the repository's user-site root. The existing `npm run deploy` script builds the site and publishes `dist/` through `gh-pages`; deployment credentials and GitHub Pages settings must already be configured. This repository's deployment was not verified as live during this update.
 
-This runs `npm run build` and then publishes the `dist/` folder to the `gh-pages` branch using `gh-pages`.
+## Contact
 
-## 📬 Contact
-
-- **Email:** 2200049139ece@gmail.com
-- **GitHub:** [github.com/Poornesh-git](https://github.com/Poornesh-git)
-- **LinkedIn:** [linkedin.com/in/allam-poornesh](https://linkedin.com/in/allam-poornesh)
+- Email: [2200049139ece@gmail.com](mailto:2200049139ece@gmail.com)
+- GitHub: [Poornesh-git](https://github.com/Poornesh-git)
+- LinkedIn: [Allam Poornesh](https://www.linkedin.com/in/poornesh-allam/)
